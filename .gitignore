@@ -1,0 +1,12 @@
+# Ignore system & editor files
+.vscode/
+.arduinoIDE/
+.VirtualBox/
+*.xml
+*.exe
+*.msi
+*.zip
+*.crdownload
+*.pdf
+node_modules/
+.env
